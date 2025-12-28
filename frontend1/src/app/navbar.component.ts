@@ -1,4 +1,0 @@
-import { Component } from '@angular/core';
-import { RouterModule } from '@angular/router';
-@Component({selector:'app-navbar', standalone:true, imports:[RouterModule], template:`<nav class="bg-white p-4 shadow flex justify-between items-center"><div class="font-bold">Adaptive</div><div class="flex items-center space-x-4"><a routerLink="/" class="text-sm">Home</a><a routerLink="/quiz" class="text-sm">Practice</a><a routerLink="/analytics" class="text-sm">Analytics</a><a routerLink="/leaderboard" class="text-sm">Leaderboard</a><button *ngIf="!loggedIn" routerLink="/login" class="px-3 py-1 bg-blue-600 text-white rounded">Sign in</button><button *ngIf="loggedIn" (click)="logout()" class="px-3 py-1 bg-red-600 text-white rounded">Sign out</button></div></nav>`})
-export class NavbarComponent { get loggedIn(){ return !!localStorage.getItem('jwt'); } logout(){ localStorage.removeItem('jwt'); window.location.href = '/login'; } }
