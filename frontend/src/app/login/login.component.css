@@ -1,0 +1,93 @@
+  :host {
+    display: block;
+    animation: fadeIn 0.6s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Input field glow and interaction */
+  input {
+    background: #fff;
+    border-radius: 0.5rem;
+  }
+
+  input:focus {
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.25);
+    border-color: #3b82f6;
+    transform: scale(1.01);
+  }
+
+  /* Button hover & press animation */
+  button {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+
+  button:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 6px 15px rgba(37, 99, 235, 0.25);
+  }
+
+  button:active {
+    transform: translateY(0) scale(0.98);
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+  }
+
+  /* Label hover feedback */
+  label {
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+
+  label:hover {
+    color: #2563eb;
+  }
+
+  /* Link underline animation */
+  a {
+    position: relative;
+    text-decoration: none;
+  }
+
+  a::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background-color: #2563eb;
+    transition: width 0.3s ease;
+  }
+
+  a:hover::after {
+    width: 100%;
+  }
+
+  /* Card subtle hover effect */
+  .card-container {
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(229, 231, 235, 0.7);
+    border-radius: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .card-container:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.1);
+  }
+
+  /* Smooth transitions for everything */
+  * {
+    transition: all 0.25s ease;
+  }
+
+  /* Error fade-in animation */
+  .error-message {
+    color: #dc2626;
+    animation: fadeIn 0.4s ease-in;
+  }

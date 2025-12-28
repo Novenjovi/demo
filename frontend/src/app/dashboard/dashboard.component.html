@@ -1,0 +1,24 @@
+  <div>
+    <h2>Dashboard</h2>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <div style="background:white;padding:16px;border-radius:10px;min-width:200px;box-shadow:0 4px 12px rgba(0,0,0,0.05)">
+        <h4>Progress</h4>
+        <p>{{ summary?.progress || '—' }}</p>
+      </div>
+      <div style="background:white;padding:16px;border-radius:10px;min-width:200px;box-shadow:0 4px 12px rgba(0,0,0,0.05)">
+        <h4>Quizzes Taken</h4>
+        <p>{{ summary?.quizzes || '—' }}</p>
+      </div>
+      <div style="background:white;padding:16px;border-radius:10px;min-width:200px;box-shadow:0 4px 12px rgba(0,0,0,0.05)">
+        <h4>Streak</h4>
+        <p>{{ summary?.streak || '—' }}</p>
+      </div>
+    </div>
+
+    <section style="margin-top:20px">
+      <h3>Latest Questions</h3>
+      <ul>
+        <li *ngFor="let q of questions">{{ q.title }}</li>
+      </ul>
+    </section>
+  </div>

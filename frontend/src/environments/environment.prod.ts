@@ -1,0 +1,1 @@
+export const environment = { production: true, apiUrl: 'http://localhost:4000/api', aiUrl: 'http://localhost:8001' };
