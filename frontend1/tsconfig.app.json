@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "files": [],
+  "include": [
+    "src/**/*.ts"       // ✅ include all Angular components & services
+  ],
+  "exclude": [
+    "test.ts",
+    "**/*.spec.ts"
+  ],
+  "compilerOptions": {
+  "lib": ["es2020", "dom"],
+  "skipLibCheck": true
+}
+}
+
+

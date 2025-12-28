@@ -31,7 +31,7 @@ name = '';
     this.error = '';
     try {
       const res: SignupResponse = await firstValueFrom(
-        this.api.post('/auth/register', { name: this.name, email: this.email, password: this.password })
+        this.api.post('/auth/signup', { name: this.name, email: this.email, password: this.password })
       );
 
       if (res?.token) {

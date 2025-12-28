@@ -1,0 +1,11 @@
+  <h2>Quiz</h2>
+    <div *ngIf="question" style="background:white;padding:16px;border-radius:8px">
+      <p><strong>{{ question.title }}</strong></p>
+      <div *ngFor="let opt of question.options; let i = index">
+        <label><input type="radio" name="opt" [(ngModel)]="selected" [value]="i" /> {{ opt }}</label>
+      </div>
+      <div style="margin-top:12px">
+        <button (click)="submit()">Submit</button>
+      </div>
+    </div>
+    <p *ngIf="!question">No active question</p>
